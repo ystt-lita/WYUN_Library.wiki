@@ -5,5 +5,8 @@
 サーバーに接続しロビーに入る前の状態です。
 #### `Connect`
 `void Connect()`  
-`void Connect(AppSettings settings)`
-サーバーに接続します。引数なしの版は[`settings`](#settings)を用いて接続します。
+`void Connect(AppSettings settings)`  
+サーバーに接続します。引数なしの版は[`settings`](#settings)を用いて接続します。  
+正常に接続が完了した場合、ロビーに接続します。
+### ロビー内
+ロビーに接続した状態です。
