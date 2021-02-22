@@ -15,15 +15,15 @@ Package Managerからインストールしてください。
 ```cs
 WYUN.Core.setting=new WYUN.AppSetting(ipAddress as string,port as int,appID as long,playerName as string);
 ```
-#### [サーバーへの接続](WYUN.Core/接続前#Connect)
+#### [サーバーへの接続](WYUN.Core#Connect)
 ```cs
 WYUN.Core.Connect();
 ```
-#### [ルームの作成と参加](WYUN.Core/ロビー内#CreateAndJoinRoom)
+#### [ルームの作成と参加](WYUN.Core#CreateAndJoinRoom)
 ```cs
 WYUN.Core.CreateAndJoinRoom(roomName as string,limit as int);
 ```
-#### [ルームメンバーへのメッセージ](WYUN.Core/ルーム内#Broad)
+#### [ルームメンバーへのメッセージ](WYUN.Core#Broad)
 ```cs
 WYUN.Core.Broad(message as string);
 ```
