@@ -21,7 +21,7 @@ WYUN.Core.Connect();
 ```
 #### [ルームの作成と参加](WYUN.Core#CreateAndJoinRoom)
 ```cs
-WYUN.Core.CreateAndJoinRoom(roomName as string,limit as int);
+WYUN.Core.CreateAndJoinRoom(roomName as string,limit as long);
 ```
 #### [ルームメンバーへのメッセージ](WYUN.Core#Broad)
 ```cs
