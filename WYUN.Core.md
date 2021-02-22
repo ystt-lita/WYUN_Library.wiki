@@ -57,3 +57,11 @@ settingsには接続時の設定を指定します。引数なしの版は[`sett
 `void Broad(string body)`  
 ルームに参加している全てのユーザーにメッセージを送信します。
 `body`にはメッセージの内容を指定します。
+## プロパティ
+### `state`
+`ServerState state`  
+このプロパティは読み取り専用です。  
+現在のサーバーの状態です。詳しくは[WYUN.ServerState](WYUN.ServerState)を確認してください。
+### `settings`
+`AppSettings settings`  
+サーバー接続時の設定です。悔しくは[WYUN.AppSettings](WYUN.AppSettings)を確認してください。
