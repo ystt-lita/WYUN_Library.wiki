@@ -1,4 +1,4 @@
-主にサーバーとの接続設定を保持するデータクラスです。string)`
+主にサーバーとの接続設定を保持するデータクラスです。
 ## メソッド
 ### `AppSettings`
 `AppSettings(string ip, int port, long appID, string name)`  
