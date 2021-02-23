@@ -9,11 +9,11 @@
 ### `UpdatedRoomMember`
 `void UpdatedRoomMember(string members)`  
 `roomMember`メッセージを受け取った時に呼び出されます。  
-`members`にはJSON形式のテキストが格納されています。[`WYUN.Deserialization.MemberList`](WYUN.Deserialization#MemberList)クラスにデシリアライズできます。詳しくは該当クラスおよび[WYUN Serverの該当メッセージ](https://github.com/ystt-lita/WYUN_Server/wiki/ルーム内状態#roomMember)を確認してください。
+`members`にはJSON形式のテキストが格納されています。[`WYUN.Deserialization.MemberList`](WYUN.Deserialization.MemberList)クラスにデシリアライズできます。詳しくは該当クラスおよび[WYUN Serverの該当メッセージ](https://github.com/ystt-lita/WYUN_Server/wiki/ルーム内状態#roomMember)を確認してください。
 ### `UpdatedRoomOption`
 `void UpdatedRoomOption(string option)`  
 `roomOption`メッセージを受け取った時に呼び出されます。  
-`option`にはJSON形式のテキストが格納されています。[`WYUN.Queries.CreateQuery`](WYUN.Queries#CreateQuery)クラスにデシリアライズできます。詳しくは該当クラスおよび[WYUN Serverの該当メッセージ](https://github.com/ystt-lita/WYUN_Server/wiki/ルーム内状態#roomOption)を確認してください。
+`option`にはJSON形式のテキストが格納されています。[`WYUN.Queries.CreateQuery`](WYUN.Queries.CreateQuery)クラスにデシリアライズできます。詳しくは該当クラスおよび[WYUN Serverの該当メッセージ](https://github.com/ystt-lita/WYUN_Server/wiki/ルーム内状態#roomOption)を確認してください。
 ### `MessageReceived`
 `void MessageReceived(string message)`  
 `tell`メッセージを受け取った時に呼び出されます。  
